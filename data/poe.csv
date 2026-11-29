@@ -10,7 +10,6 @@ Anthropic,Claude-Opus-4.8,https://poe.com/claude-opus-4.8,4.2929,21.4646,,"text,
 Anthropic,Claude-Opus-4.7,https://poe.com/claude-opus-4.7,4.2929,21.4646,,"text,image->text","web_search, tools",1048576,128000,2026-04-15
 Anthropic,Claude-Sonnet-4.6,https://poe.com/claude-sonnet-4.6,2.5758,12.8788,,"text,image->text","web_search, tools",983040,128000,2026-02-05
 Anthropic,Claude-Opus-4.6,https://poe.com/claude-opus-4.6,4.2929,21.4646,,"text,image->text","web_search, tools",983040,128000,2026-02-04
-Bytedance,Seedream-4.5,https://poe.com/seedream-4.5,,,,text->text,,,,2025-12-03
 DeepSeek,DeepSeek-V4-Pro-0813,https://poe.com/deepseek-v4-pro-0813,0.6667,2,,text->text,tools,1000000,,2026-10-21
 DeepSeek,DeepSeek-V4.1-Flash-1017,https://poe.com/deepseek-v4.1-flash-1017,0.303,1.2121,,"text,image->text",tools,1048576,,2026-10-21
 DeepSeek,DeepSeek-V4-Pro,https://poe.com/deepseek-v4-pro,1.3333,4,,text->text,tools,1048576,,2026-07-30
