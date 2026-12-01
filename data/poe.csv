@@ -106,10 +106,10 @@ OpenAI,GPT-5.3-Codex,https://poe.com/gpt-5.3-codex,1.5909,12.7273,,"text,image->
 OpenAI,GPT-5.2-Pro,https://poe.com/gpt-5.2-pro,19.0909,152.727,,"text,image->text","web_search, tools",400000,128000,2025-12-11
 OpenAI,GPT-5.2,https://poe.com/gpt-5.2,1.5909,12.7273,,"text,image->text","web_search, tools",400000,128000,2025-12-08
 Thinking Machines,Inkling,https://poe.com/inkling,1.0101,4.0909,,"text,image->text",,256000,,2026-07-15
-Together AI,MiniMax-M3-T,https://poe.com/minimax-m3-t,,,0.0061,text->text,,,,2026-06-13
-Together AI,Qwen3.7-Max-T,https://poe.com/qwen3.7-max-t,,,0.0061,text->text,,,,2026-05-22
-Together AI,Pearl-Gemma-4-31B,https://poe.com/pearl-gemma-4-31b,,,0.003,text->text,,,,2026-05-15
-Together AI,Qwen3.6-Plus-T,https://poe.com/qwen3.6-plus-t,,,0.0061,text->text,,,,2026-04-30
+Together AI,MiniMax-M3-T,https://poe.com/minimax-m3-t,,,0.0021,text->text,,1048576,,2026-06-13
+Together AI,Qwen3.7-Max-T,https://poe.com/qwen3.7-max-t,,,0.016,text->text,,1000000,,2026-05-22
+Together AI,Pearl-Gemma-4-31B,https://poe.com/pearl-gemma-4-31b,,,0.0018,text->text,,32768,,2026-05-15
+Together AI,Qwen3.6-Plus-T,https://poe.com/qwen3.6-plus-t,,,0.0041,text->text,,1000000,,2026-04-30
 Together AI,DeepSeek-V4-Pro-T,https://poe.com/deepseek-v4-pro-t,,,0.015,text->text,,,,2026-04-24
 XAI,Grok-4.7,https://poe.com/grok-4.7,2.0202,6.0606,,"text,image->text","web_search, tools",500000,,2026-09-21
 XAI,Grok-4.6,https://poe.com/grok-4.6,2.0202,6.0606,,"text,image->text","web_search, tools",500000,,2026-08-11
