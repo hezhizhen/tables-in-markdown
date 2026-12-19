@@ -93,6 +93,8 @@ Meta,Muse-Spark-1.1,https://poe.com/muse-spark-1-1,1.2626,4.2929,,"text,image->t
 MiniMax,MiniMax-M2.1,https://poe.com/minimax-m2.1,0.303,1.2121,,text->text,tools,204800,,2026-07-24
 MiniMax,MiniMax-M2.5,https://poe.com/minimax-m2.5,0.303,1.2121,,text->text,tools,196608,,2026-07-24
 MiniMax,MiniMax-M3,https://poe.com/minimax-m3,0.303,1.2121,,"text,image->text",tools,512000,,2026-07-22
+Mistral,Mistral-5-Flash,https://poe.com/mistral-5-flash,0.2121,0.6061,,"text,image->text",tools,1048576,,2026-12-18
+Mistral,Mistral-5-Nano,https://poe.com/mistral-5-nano,0.1061,0.303,,"text,image->text",tools,1048576,,2026-12-18
 Mistral,Mistral-Large-4,https://poe.com/mistral-large-4,1.3737,4.2222,,"text,image->text",tools,524288,,2026-10-07
 Moonshot AI,Kimi-K3.1-Pro,https://poe.com/kimi-k3.1-pro,2.0202,10.101,,"text,image->text",tools,1048576,,2026-10-23
 Moonshot AI,Kimi-K2.6,https://poe.com/kimi-k2.6,0.9596,4.0404,,"text,image->text",tools,262000,,2026-07-24
